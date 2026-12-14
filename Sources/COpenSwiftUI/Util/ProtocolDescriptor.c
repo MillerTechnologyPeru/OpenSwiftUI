@@ -21,6 +21,9 @@ OPENSWIFTUI_EXPORT
 const void *OPENSWIFTUI_MANGLED(8CommandsMp);
 
 OPENSWIFTUI_EXPORT
+const void *OPENSWIFTUI_MANGLED(14ToolbarContentMp);
+
+OPENSWIFTUI_EXPORT
 const void *OPENSWIFTUI_MANGLED(15PreviewProviderMp);
 
 const void *_sceneProtocolDescriptor(void) {
@@ -29,6 +32,10 @@ const void *_sceneProtocolDescriptor(void) {
 
 const void *_commandsProtocolDescriptor(void) {
     return &OPENSWIFTUI_MANGLED(8CommandsMp);
+}
+
+const void *_toolbarContentProtocolDescriptor(void) {
+    return &OPENSWIFTUI_MANGLED(14ToolbarContentMp);
 }
 
 const void *_previewProviderProtocolDescriptor(void) {
